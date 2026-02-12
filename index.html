@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Akash V | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2 class="logo">Akash V</h2>
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button onclick="toggleDarkMode()">🌙</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <h1>Akash V</h1>
+        <h3>Full Stack Developer</h3>
+        <p>
+            Passionate developer skilled in building scalable full-stack applications 
+            using modern technologies like React, Node.js, and MongoDB.
+        </p>
+        <a href="#projects" class="btn">View My Project</a>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a 21-year-old Computer Science student at 
+            KLE Society S Nijalingappa College. 
+            I have strong interest in full-stack web development and 
+            enjoy building scalable and real-world applications.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skill-container">
+            <div>
+                <h3>Frontend</h3>
+                <p>HTML, CSS, JavaScript, React (Vite)</p>
+            </div>
+            <div>
+                <h3>Backend</h3>
+                <p>Node.js, Express, MongoDB</p>
+            </div>
+            <div>
+                <h3>Other</h3>
+                <p>Python, JWT, Stripe, NodeMailer</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Project</h2>
+
+        <div class="project-card">
+            <h3>🎬 Movie Ticket Booking Application</h3>
+            <p>
+                A full-stack movie ticket booking system with user authentication, 
+                seat selection, online payment, and admin dashboard.
+            </p>
+
+            <p><strong>Tech Stack:</strong> React (Vite), Node.js, Express, MongoDB</p>
+
+            <ul>
+                <li>Integrated Clerk authentication with role-based access</li>
+                <li>Used TMDB API for dynamic movie data</li>
+                <li>Stripe payment integration with webhook support</li>
+                <li>NodeMailer email confirmations</li>
+                <li>JWT-secured REST APIs</li>
+                <li>Responsive design for all devices</li>
+                <li>Deployed on Vercel</li>
+            </ul>
+
+            <a href="#">GitHub Repository</a>
+            <a href="#">Live Demo</a>
+        </div>
+
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <h2>Education</h2>
+
+        <p><strong>Bachelor's Degree</strong></p>
+        <p>KLE Society S Nijalingappa College</p>
+
+        <br>
+
+        <p><strong>PUC</strong> - BGS PU College (97%)</p>
+        <p><strong>SSLC</strong> - Paranga Vidya Kendra (85%)</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: akashakhi6363@gmail.com</p>
+
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Akash V | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
